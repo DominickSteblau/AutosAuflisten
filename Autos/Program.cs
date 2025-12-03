@@ -6,6 +6,7 @@
         static void Main(string[] args)
         {
             int auswahl=0;
+            Console.WriteLine("Hallo Welt");
             Console.WriteLine("=========== Auto-Verwaltung ===========");
             string []  menu = new string[4];
             menu[0] = "1. Neues Auto hinzufügen";
@@ -117,5 +118,8 @@
             Console.WriteLine("Autos wurden sortiert nach Baujahr!");
         }
 
+
+
     }
+
 }
